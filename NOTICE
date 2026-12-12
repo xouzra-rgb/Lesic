@@ -1,0 +1,25 @@
+# Notices and Attributions
+
+## Upstream project
+
+Lesic is a modified derivative of **BitChord Desktop Revived**:
+
+https://github.com/Bntagaaa/BitChord-Desktop-Revived
+
+The upstream project and its contributors retain the copyright and other rights applicable to their original work. Existing copyright headers, attribution notices, and license notices in upstream-derived files must remain intact.
+
+## Lesic modifications
+
+Lesic-specific modifications and original contributions are maintained by **wiyan-381player**. This attribution does not claim ownership of upstream code or third-party components.
+
+## License
+
+The project is distributed under the GNU General Public License version 3.0. See the [LICENSE](LICENSE) file for the complete license text.
+
+## Third-party components
+
+This project may include or depend on software, libraries, assets, and tools provided by third parties under their own licenses. Their applicable notices and license terms remain in force. A complete third-party inventory should be maintained before distributing release binaries.
+
+## Independence
+
+Lesic is an independent project. It is not an official BitChord product and is not endorsed by the upstream project or its contributors.
